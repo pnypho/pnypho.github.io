@@ -4,4 +4,4 @@ title: Home
 
 # Lyrics archive
 
-Coming soon.
+- [Ҳеч ким йўқ](songs/hech-kim-yoq.md)
